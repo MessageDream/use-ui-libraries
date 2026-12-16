@@ -4,13 +4,13 @@ A [Claude Code](https://docs.anthropic.com/en/docs/claude-code) skill that makes
 
 ## What it does
 
-This skill auto-triggers when Claude Code detects you're building UI — creating components, designing pages, adding frontend features, or working on any web application interface. It ensures Claude always reaches for pre-built, battle-tested components before writing custom ones.
+This skill auto-triggers when Claude Code detects you're building UI — creating components, designing pages, adding frontend features, or working on any web application interface. It ensures Claude uses existing libraries instead of inventing components from scratch.
 
 ### Decision flow
 
 1. **Check the project's existing library** — already using Chakra, MUI, Mantine, etc.? Use that
 2. **Check component registries** — need animations or specialized components? Check compatible registries
-3. **Check AI-specific components** — building AI features? Use AI SDK Elements or CopilotKit
+3. **Check AI-specific components** — building AI features? Check AI SDK Elements, Beautiful UI, and CopilotKit
 4. **Check enterprise design systems** — building for Microsoft, Shopify, etc.? Use their system
 5. **Only build custom** if nothing covers the need
 
@@ -47,6 +47,7 @@ This skill auto-triggers when Claude Code detects you're building UI — creatin
 
 | Tool | What it does |
 |------|-------------|
+| [**Beautiful UI**](https://www.beautifului.dev/) | Beautiful UI components for modern applications |
 | [**AI SDK Elements**](https://elements.ai-sdk.dev) | Chat, code, voice, and workflow components built on shadcn/ui |
 | [**Vercel AI SDK**](https://sdk.vercel.ai) | Core AI chat hooks, streaming, model integration |
 | [**CopilotKit**](https://copilotkit.ai) | Framework for AI copilots in apps |
@@ -90,7 +91,7 @@ Then commit `.claude/skills/use-ui-libraries/SKILL.md` to your repo.
 4. **Compose** existing components to build complex UIs
 5. For new projects, default to shadcn/ui
 6. For animations, check registries before building custom
-7. For AI features, check AI SDK Elements and CopilotKit before building custom
+7. For AI features, check AI SDK Elements, Beautiful UI, and CopilotKit before building custom
 
 ## License
 
