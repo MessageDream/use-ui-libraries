@@ -20,7 +20,7 @@ Before writing ANY UI component, follow this checklist:
 
 1. **Check the project's existing library** — Does the project already use a component library? If so, use that
 2. **Check component registries** — Need something the project's library doesn't have? Check compatible registries
-3. **Check for AI-specific components** — Building AI features? Use AI SDK Elements or CopilotKit
+3. **Check for AI-specific components** — Building AI features? Use AI SDK Elements, Beautiful UI, or CopilotKit
 4. **Check enterprise design systems** — Building for a specific platform? Use their official design system
 5. **Only build custom** if no library, registry, or design system covers the need — and even then, build on top of existing primitives
 
@@ -80,6 +80,11 @@ Copy-into-project component collections, compatible with the shadcn/ui model. Us
 
 ## AI-Specific Components
 
+### Beautiful UI
+
+**Docs:** https://www.beautifului.dev/
+**What it is:** A collection of beautiful UI components for modern applications.
+
 ### AI SDK Elements
 
 **Docs:** https://elements.ai-sdk.dev/
@@ -114,7 +119,7 @@ Copy-into-project component collections, compatible with the shadcn/ui model. Us
 If a project targets a specific platform, use its official design system:
 
 | Platform | Design System | Package |
-|----------|--------------|---------|
+|----------|---------------|---------|
 | **Microsoft** | Fluent UI | `@fluentui/react-components` |
 | **Google** | Material UI / MUI | `@mui/material` |
 | **IBM** | Carbon | `@carbon/react` |
@@ -137,7 +142,7 @@ When a design-focused skill (like `frontend-design`) is also active:
 ## Strict Rules
 
 1. **NEVER** hand-write a standard UI element (button, dialog, dropdown, form input, card, table, tabs, toast, etc.) when a component library has it — even when applying custom design
-2. **NEVER** hand-write AI interface patterns (chat, code blocks, prompt inputs, streaming indicators, workflows) when AI SDK Elements or CopilotKit covers it
+2. **NEVER** hand-write AI interface patterns (chat, code blocks, prompt inputs, streaming indicators, workflows) when AI SDK Elements, Beautiful UI, or CopilotKit covers it
 3. **ALWAYS** check if a needed component exists in any available library before building custom
 4. **ALWAYS** install components via CLI when available, not by copy-pasting from documentation
 5. **COMPOSE** existing components to build complex UIs rather than creating monolithic custom components
